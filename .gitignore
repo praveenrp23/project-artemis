@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets & Credentials (NEVER COMMIT)
+.env
+firebase_key.json
+*serviceAccount*.json
+*.pem
+
+# Runtime Data & Privacy (Keep folders via .gitkeep, ignore images/logs)
+captures/*
+!captures/.gitkeep
+logs/*
+!logs/.gitkeep
+database/missing_persons/*
+!database/missing_persons/.gitkeep
+database/wanted_criminals/*
+!database/wanted_criminals/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
